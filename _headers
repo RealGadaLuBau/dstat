@@ -1,0 +1,8 @@
+# Aset statis — cache browser 7 hari (paritas .htaccess versi PHP)
+/assets/*
+  Cache-Control: public, max-age=604800
+
+# Header dasar semua respons
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
